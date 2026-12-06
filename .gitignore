@@ -1,0 +1,14 @@
+# Segredos: senhas, tokens e chaves nunca vão para este repositório público
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.pem
+*.key
+*.p12
+# Saídas temporárias do build do APK
+codigo/apk/build/
+codigo/apk/assets/
+codigo/apk/out/
+__pycache__/
